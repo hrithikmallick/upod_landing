@@ -1095,10 +1095,6 @@ a {
   background: url(images/pattern-bg.png) no-repeat;
 }
 
-.background.normal-bg {
-  background: url(images/newsletter-image.jpg) no-repeat;
-}
-
 /* large text */
 .title-xlarge {
   font-size: calc(2rem + 10vw);
