@@ -1,2 +1,2 @@
-// Storefront address, for example 'https://shop.example.com'. Leave empty until it is known.
-window.UPOD_STORE_URL = '';
+// Storefront address.
+window.UPOD_STORE_URL = 'https://shop.upodhoukon.com';

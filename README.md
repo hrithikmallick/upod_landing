@@ -20,7 +20,7 @@ The shop is a separate Cloudflare Worker. Set its address in `js/config.js`:
 window.UPOD_STORE_URL = 'https://your-storefront-address';
 ```
 
-- **Shop links:** a link with `data-shop="/categories/products/shirts"` goes to that path on the storefront.
+- **Shop links:** a link with `data-shop="/casual/products/shirts"` goes to that path on the storefront.
 - **Contact form:** it posts JSON to `/api/contact` on the storefront.
 - **While the value is empty:** shop links go to the contact section, and the form asks visitors to use Instagram. On `localhost` or `127.0.0.1`, the page uses `http://127.0.0.1:8788` instead.
 
