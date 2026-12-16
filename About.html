@@ -9,6 +9,8 @@
         integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
     <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="js/config.js"></script>
+    <script src="js/content.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -87,27 +89,27 @@
     </style>
 </head>
 
-<body class="bg-gray-50">
+<body class="bg-gray-50" data-page="landing-about">
     <!-- Navbar -->
     <div id="navbar"></div>
     <!-- Places Section -->
-    <div id="places-section" class="py-20 px-4">
+    <div id="places-section" data-section="places" class="py-20 px-4">
         <div class="max-w-7xl mx-auto">
-            <h2 class="text-4xl font-bold text-center mb-4 text-gray-800 fade-in">Famous Heritage Places</h2>
-            <p class="text-lg text-center text-gray-600 mb-16 fade-in">Each place tells a story through its legendary
+            <h2 class="text-4xl font-bold text-center mb-4 text-gray-800 fade-in" data-text="heading">Famous Heritage Places</h2>
+            <p class="text-lg text-center text-gray-600 mb-16 fade-in" data-text="text">Each place tells a story through its legendary
                 products</p>
-            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8" data-list="places">
                 <!-- Birbhum -->
-                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in"
-                    onclick="openModal('birbhum')">
+                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in" data-item
+                    onclick="openModal(this)">
                     <div class="h-64 relative cursor-pointer">
                         <img src="images/Places/birbhum.jpeg" alt="Birbhum"
-                            class="absolute inset-0 w-full h-full object-cover" />
+                            class="absolute inset-0 w-full h-full object-cover" data-photo="photo" data-alt="name" />
                     </div>
                     <div class="p-8">
-                        <h3 class="text-3xl font-bold">Birbhum</h3>
-                        <h4 class="text-2xl font-semibold mb-3 text-gray-800">Terracotta & Handicrafts</h4>
-                        <p class="text-gray-600 mb-4">Famous for exquisite terracotta work, traditional pottery, and
+                        <h3 class="text-3xl font-bold" data-text="name">Birbhum</h3>
+                        <h4 class="text-2xl font-semibold mb-3 text-gray-800" data-text="craft">Terracotta & Handicrafts</h4>
+                        <p class="text-gray-600 mb-4" data-text="text">Famous for exquisite terracotta work, traditional pottery, and
                             vibrant folk art that has been passed down through generations.</p>
                         <div class="flex items-center text-purple-600 font-semibold cursor-pointer">
                             <span>Explore Products</span>
@@ -116,16 +118,16 @@
                     </div>
                 </div>
                 <!-- Bankura -->
-                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in"
-                    onclick="openModal('bankura')">
+                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in" data-item
+                    onclick="openModal(this)">
                     <div class="h-64 relative cursor-pointer">
                         <img src="images/Places/bankura.jpeg" alt="Bankura"
-                            class="absolute inset-0 w-full h-full object-cover" />
+                            class="absolute inset-0 w-full h-full object-cover" data-photo="photo" data-alt="name" />
                     </div>
                     <div class="p-8">
-                        <h3 class="text-3xl font-bold">Bankura</h3>
-                        <h4 class="text-2xl font-semibold mb-3 text-gray-800">Bankura Horse & Pottery</h4>
-                        <p class="text-gray-600 mb-4">World-renowned for the iconic Bankura horse, traditional clay
+                        <h3 class="text-3xl font-bold" data-text="name">Bankura</h3>
+                        <h4 class="text-2xl font-semibold mb-3 text-gray-800" data-text="craft">Bankura Horse & Pottery</h4>
+                        <p class="text-gray-600 mb-4" data-text="text">World-renowned for the iconic Bankura horse, traditional clay
                             crafts, and the ancient art of terracotta temple decoration.</p>
                         <div class="flex items-center text-purple-600 font-semibold cursor-pointer">
                             <span>Explore Products</span>
@@ -134,16 +136,16 @@
                     </div>
                 </div>
                 <!-- Santipur -->
-                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in"
-                    onclick="openModal('santipur')">
+                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in" data-item
+                    onclick="openModal(this)">
                     <div class="h-64 relative cursor-pointer">
                         <img src="images/Places/santipur.jpeg" alt="Santipur"
-                            class="absolute inset-0 w-full h-full object-cover" />
+                            class="absolute inset-0 w-full h-full object-cover" data-photo="photo" data-alt="name" />
                     </div>
                     <div class="p-8">
-                        <h3 class="text-3xl font-bold">Santipur</h3>
-                        <h4 class="text-2xl font-semibold mb-3 text-gray-800">Handloom Textiles</h4>
-                        <p class="text-gray-600 mb-4">Celebrated for fine handloom sarees, traditional weaving
+                        <h3 class="text-3xl font-bold" data-text="name">Santipur</h3>
+                        <h4 class="text-2xl font-semibold mb-3 text-gray-800" data-text="craft">Handloom Textiles</h4>
+                        <p class="text-gray-600 mb-4" data-text="text">Celebrated for fine handloom sarees, traditional weaving
                             techniques, and exquisite cotton and silk fabrics.</p>
                         <div class="flex items-center text-purple-600 font-semibold cursor-pointer">
                             <span>Explore Products</span>
@@ -152,16 +154,16 @@
                     </div>
                 </div>
                 <!-- Santiniketan -->
-                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in"
-                    onclick="openModal('santiniketan')">
+                <div class="card-hover bg-white rounded-3xl shadow-lg overflow-hidden fade-in" data-item
+                    onclick="openModal(this)">
                     <div class="h-64 relative cursor-pointer">
                         <img src="images/Places/santiniketan.jpeg" alt="Santiniketan"
-                            class="absolute inset-0 w-full h-full object-cover" />
+                            class="absolute inset-0 w-full h-full object-cover" data-photo="photo" data-alt="name" />
                     </div>
                     <div class="p-8">
-                        <h3 class="text-3xl font-bold">Santiniketan</h3>
-                        <h4 class="text-2xl font-semibold mb-3 text-gray-800">Leather Goods & Art</h4>
-                        <p class="text-gray-600 mb-4">Famous for premium leather products, artistic crafts, and the
+                        <h3 class="text-3xl font-bold" data-text="name">Santiniketan</h3>
+                        <h4 class="text-2xl font-semibold mb-3 text-gray-800" data-text="craft">Leather Goods & Art</h4>
+                        <p class="text-gray-600 mb-4" data-text="text">Famous for premium leather products, artistic crafts, and the
                             cultural legacy of Rabindranath Tagore's creative vision.</p>
                         <div class="flex items-center text-purple-600 font-semibold cursor-pointer">
                             <span>Explore Products</span>
@@ -174,24 +176,24 @@
     </div>
 
     <!-- Interactive Stats Section -->
-    <div class="bg-gradient-to-r from-orange-700 to-orange-800 py-16">
+    <div data-section="numbers" class="bg-gradient-to-r from-orange-700 to-orange-800 py-16">
         <div class="max-w-6xl mx-auto px-4">
-            <div class="grid md:grid-cols-4 gap-8 text-center text-white">
-                <div class="fade-in">
-                    <div class="text-4xl font-bold mb-2" id="counter1">0</div>
-                    <div class="text-lg">Years of Heritage</div>
+            <div class="grid md:grid-cols-4 gap-8 text-center text-white" data-list="numbers">
+                <div class="fade-in" data-item>
+                    <div class="text-4xl font-bold mb-2" data-count="500">0</div>
+                    <div class="text-lg" data-text="label">Years of Heritage</div>
                 </div>
-                <div class="fade-in">
-                    <div class="text-4xl font-bold mb-2" id="counter2">0</div>
-                    <div class="text-lg">Artisan Families</div>
+                <div class="fade-in" data-item>
+                    <div class="text-4xl font-bold mb-2" data-count="1200">0</div>
+                    <div class="text-lg" data-text="label">Artisan Families</div>
                 </div>
-                <div class="fade-in">
-                    <div class="text-4xl font-bold mb-2" id="counter3">0</div>
-                    <div class="text-lg">Unique Products</div>
+                <div class="fade-in" data-item>
+                    <div class="text-4xl font-bold mb-2" data-count="50">0</div>
+                    <div class="text-lg" data-text="label">Unique Products</div>
                 </div>
-                <div class="fade-in">
-                    <div class="text-4xl font-bold mb-2" id="counter4">0</div>
-                    <div class="text-lg">Cultural Awards</div>
+                <div class="fade-in" data-item>
+                    <div class="text-4xl font-bold mb-2" data-count="25">0</div>
+                    <div class="text-lg" data-text="label">Cultural Awards</div>
                 </div>
             </div>
         </div>
@@ -211,12 +213,36 @@
         </div>
     </div>
 
+    <template id="place-details">
+        <div class="grid md:grid-cols-2 gap-8">
+            <div>
+                <div class="bg-gradient-to-br p-6 rounded-2xl mb-6" data-background>
+                    <div class="mb-4">
+                        <img src="images/Places/birbhum.jpeg" alt="" class="w-100 h-100 object-cover rounded-2xl">
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-center">Famous Products</h3>
+                    <ul class="space-y-3"></ul>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-4">Why Famous?</h3>
+                <p class="text-gray-600 mb-4" data-detail="famous"></p>
+                <h3 class="text-2xl font-semibold mb-4">Historical Significance</h3>
+                <p class="text-gray-600 mb-4" data-detail="history"></p>
+                <h3 class="text-2xl font-semibold mb-4">Cultural Impact</h3>
+                <p class="text-gray-600" data-detail="impact"></p>
+            </div>
+        </div>
+    </template>
+
     <script>
         // Fetch Navbar
         fetch("navbar.html")
             .then(res => res.text())
             .then(data => {
-                document.getElementById("navbar").innerHTML = data;
+                const navbar = document.getElementById("navbar");
+                navbar.innerHTML = data;
+                siteContent.ready.then(() => siteContent.refill(navbar.querySelector('[data-fixed]')));
                 // Re-initialize Bootstrap components if needed (e.g., for navbar toggle)
                 const navbarTogglers = document.querySelectorAll('.navbar-toggler');
                 navbarTogglers.forEach(toggler => {
@@ -246,13 +272,10 @@
             });
         }, observerOptions);
 
-        document.querySelectorAll('.fade-in').forEach(el => {
-            observer.observe(el);
-        });
+        siteContent.ready.then(() => document.querySelectorAll('.fade-in').forEach(el => observer.observe(el)));
 
         // Counter animation
-        function animateCounter(id, target, duration = 2000) {
-            const element = document.getElementById(id);
+        function animateCounter(element, target, duration = 2000) {
             const start = 0;
             const increment = target / (duration / 16);
             let current = start;
@@ -271,144 +294,80 @@
         const statsObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    animateCounter('counter1', 500);
-                    animateCounter('counter2', 1200);
-                    animateCounter('counter3', 50);
-                    animateCounter('counter4', 25);
+                    entry.target.querySelectorAll('[data-count]').forEach((element) => {
+                        animateCounter(element, Number(siteContent.of(element)?.number ?? element.dataset.count) || 0);
+                    });
                     statsObserver.unobserve(entry.target);
                 }
             });
         });
 
-        statsObserver.observe(document.querySelector('.bg-gradient-to-r'));
+        siteContent.ready.then(() => document.querySelectorAll('[data-section="numbers"]').forEach((section) => statsObserver.observe(section)));
 
         // Modal functionality
-        const placeData = {
-            birbhum: {
-                title: 'Birbhum - Land of Red Soil',
-                content: `
-                    <div class="grid md:grid-cols-2 gap-8">
-                        <div>
-                            <div class="bg-gradient-to-br from-orange-100 to-red-100 p-6 rounded-2xl mb-6">
-                                <div class="mb-4">
-                                    <img src="images/Places/birbhum.jpeg" alt="Birbhum" class="w-100 h-100 object-cover rounded-2xl">
-                                </div>
-                                <h3 class="text-2xl font-semibold mb-4 text-center">Famous Products</h3>
-                                <ul class="space-y-3">
-                                    <li class="flex items-center"><span class="text-orange-500 mr-2">•</span> Terracotta Pottery</li>
-                                    <li class="flex items-center"><span class="text-orange-500 mr-2">•</span> Folk Art Paintings</li>
-                                    <li class="flex items-center"><span class="text-orange-500 mr-2">•</span> Traditional Masks</li>
-                                    <li class="flex items-center"><span class="text-orange-500 mr-2">•</span> Handmade Dolls</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl font-semibold mb-4">Why Famous?</h3>
-                            <p class="text-gray-600 mb-4">Birbhum's red laterite soil is perfect for pottery making. The region has been a center for terracotta art for over 1000 years.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Historical Significance</h3>
-                            <p class="text-gray-600 mb-4">Dating back to the Pala dynasty (8th-12th century), Birbhum's artisans have preserved ancient techniques. The famous Baluchari sarees and terracotta temples showcase this rich heritage.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Cultural Impact</h3>
-                            <p class="text-gray-600">Home to Tagore's Santiniketan, Birbhum blends traditional crafts with modern artistic expression, making it a UNESCO Creative City.</p>
-                        </div>
-                    </div>
-                `
+        // What each card opens. The admin panel's content replaces it.
+        const places = [
+            {
+                color: "orange", title: "Birbhum - Land of Red Soil", photo: "images/Places/birbhum.jpeg", name: "Birbhum",
+                products: [{ name: "Terracotta Pottery" }, { name: "Folk Art Paintings" }, { name: "Traditional Masks" }, { name: "Handmade Dolls" }],
+                famous: "Birbhum's red laterite soil is perfect for pottery making. The region has been a center for terracotta art for over 1000 years.",
+                history: "Dating back to the Pala dynasty (8th-12th century), Birbhum's artisans have preserved ancient techniques. The famous Baluchari sarees and terracotta temples showcase this rich heritage.",
+                impact: "Home to Tagore's Santiniketan, Birbhum blends traditional crafts with modern artistic expression, making it a UNESCO Creative City.",
             },
-            bankura: {
-                title: 'Bankura - Home of the Legendary Horse',
-                content: `
-                    <div class="grid md:grid-cols-2 gap-8">
-                        <div>
-                            <div class="bg-gradient-to-br from-green-100 to-blue-100 p-6 rounded-2xl mb-6">
-                                <div class="mb-4">
-                                    <img src="images/Places/bankura.jpeg" alt="Bankura" class="w-100 h-100 object-cover rounded-2xl">
-                                </div>
-                                <h3 class="text-2xl font-semibold mb-4 text-center">Famous Products</h3>
-                                <ul class="space-y-3">
-                                    <li class="flex items-center"><span class="text-green-500 mr-2">•</span> Bankura Horse</li>
-                                    <li class="flex items-center"><span class="text-green-500 mr-2">•</span> Terracotta Jewelry</li>
-                                    <li class="flex items-center"><span class="text-green-500 mr-2">•</span> Clay Figurines</li>
-                                    <li class="flex items-center"><span class="text-green-500 mr-2">•</span> Decorative Tiles</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl font-semibold mb-4">Why Famous?</h3>
-                            <p class="text-gray-600 mb-4">The Bankura Horse is a symbol of strength and speed, representing the royal heritage of Bengal. It's recognized globally as an icon of Indian handicrafts.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Historical Significance</h3>
-                            <p class="text-gray-600 mb-4">Created in the village of Panchmura for over 400 years, these horses were originally made as offerings to local deities. The craft has been passed down through generations of potter families.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Cultural Impact</h3>
-                            <p class="text-gray-600">The Bankura Horse has become West Bengal's cultural ambassador, featured in museums worldwide and inspiring contemporary artists globally.</p>
-                        </div>
-                    </div>
-                `
+            {
+                color: "green", title: "Bankura - Home of the Legendary Horse", photo: "images/Places/bankura.jpeg", name: "Bankura",
+                products: [{ name: "Bankura Horse" }, { name: "Terracotta Jewelry" }, { name: "Clay Figurines" }, { name: "Decorative Tiles" }],
+                famous: "The Bankura Horse is a symbol of strength and speed, representing the royal heritage of Bengal. It's recognized globally as an icon of Indian handicrafts.",
+                history: "Created in the village of Panchmura for over 400 years, these horses were originally made as offerings to local deities. The craft has been passed down through generations of potter families.",
+                impact: "The Bankura Horse has become West Bengal's cultural ambassador, featured in museums worldwide and inspiring contemporary artists globally.",
             },
-            santipur: {
-                title: 'Santipur - The Weaving Capital',
-                content: `
-                    <div class="grid md:grid-cols-2 gap-8">
-                        <div>
-                            <div class="bg-gradient-to-br from-pink-100 to-purple-100 p-6 rounded-2xl mb-6">
-                                <div class="mb-4">
-                                    <img src="images/Places/santipur.jpeg" alt="Santipur" class="w-100 h-100 object-cover rounded-2xl">
-                                </div>
-                                <h3 class="text-2xl font-semibold mb-4 text-center">Famous Products</h3>
-                                <ul class="space-y-3">
-                                    <li class="flex items-center"><span class="text-pink-500 mr-2">•</span> Handloom Sarees</li>
-                                    <li class="flex items-center"><span class="text-pink-500 mr-2">•</span> Cotton Fabrics</li>
-                                    <li class="flex items-center"><span class="text-pink-500 mr-2">•</span> Silk Textiles</li>
-                                    <li class="flex items-center"><span class="text-pink-500 mr-2">•</span> Traditional Dhotis</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl font-semibold mb-4">Why Famous?</h3>
-                            <p class="text-gray-600 mb-4">Santipur is renowned for its fine cotton handloom products, especially the delicate and intricate weaving patterns that require exceptional skill.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Historical Significance</h3>
-                            <p class="text-gray-600 mb-4">Established in the 17th century, Santipur became a major textile center during British rule. The town's weavers supplied fabrics to the Mughal courts and European traders.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Cultural Impact</h3>
-                            <p class="text-gray-600">Santipur handloom products are prized for their durability and elegance, representing the pinnacle of Bengali textile craftsmanship and supporting thousands of weaver families.</p>
-                        </div>
-                    </div>
-                `
+            {
+                color: "pink", title: "Santipur - The Weaving Capital", photo: "images/Places/santipur.jpeg", name: "Santipur",
+                products: [{ name: "Handloom Sarees" }, { name: "Cotton Fabrics" }, { name: "Silk Textiles" }, { name: "Traditional Dhotis" }],
+                famous: "Santipur is renowned for its fine cotton handloom products, especially the delicate and intricate weaving patterns that require exceptional skill.",
+                history: "Established in the 17th century, Santipur became a major textile center during British rule. The town's weavers supplied fabrics to the Mughal courts and European traders.",
+                impact: "Santipur handloom products are prized for their durability and elegance, representing the pinnacle of Bengali textile craftsmanship and supporting thousands of weaver families.",
             },
-            santiniketan: {
-                title: 'Santiniketan - Tagore\'s Creative Haven',
-                content: `
-                    <div class="grid md:grid-cols-2 gap-8">
-                        <div>
-                            <div class="bg-gradient-to-br from-yellow-100 to-orange-100 p-6 rounded-2xl mb-6">
-                                <div class="mb-4">
-                                    <img src="images/Places/santiniketan.jpeg" alt="Santiniketan" class="w-100 h-100 object-cover rounded-2xl">
-                                </div>
-                                <h3 class="text-2xl font-semibold mb-4 text-center">Famous Products</h3>
-                                <ul class="space-y-3">
-                                    <li class="flex items-center"><span class="text-yellow-500 mr-2">•</span> Leather Goods</li>
-                                    <li class="flex items-center"><span class="text-yellow-500 mr-2">•</span> Batik Textiles</li>
-                                    <li class="flex items-center"><span class="text-yellow-500 mr-2">•</span> Artistic Crafts</li>
-                                    <li class="flex items-center"><span class="text-yellow-500 mr-2">•</span> Handmade Paper</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div>
-                            <h3 class="text-2xl font-semibold mb-4">Why Famous?</h3>
-                            <p class="text-gray-600 mb-4">Santiniketan's leather industry produces high-quality bags, shoes, and accessories. The artistic influence of Visva-Bharati University adds unique aesthetic value.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Historical Significance</h3>
-                            <p class="text-gray-600 mb-4">Founded by Rabindranath Tagore in 1901, Santiniketan became a center for arts and crafts education. The leather craft tradition began in the 1920s as part of rural reconstruction efforts.</p>
-                            <h3 class="text-2xl font-semibold mb-4">Cultural Impact</h3>
-                            <p class="text-gray-600">Santiniketan represents the fusion of traditional craftsmanship with modern design philosophy, embodying Tagore's vision of holistic education and cultural preservation.</p>
-                        </div>
-                    </div>
-                `
-            }
+            {
+                color: "yellow", title: "Santiniketan - Tagore's Creative Haven", photo: "images/Places/santiniketan.jpeg", name: "Santiniketan",
+                products: [{ name: "Leather Goods" }, { name: "Batik Textiles" }, { name: "Artistic Crafts" }, { name: "Handmade Paper" }],
+                famous: "Santiniketan's leather industry produces high-quality bags, shoes, and accessories. The artistic influence of Visva-Bharati University adds unique aesthetic value.",
+                history: "Founded by Rabindranath Tagore in 1901, Santiniketan became a center for arts and crafts education. The leather craft tradition began in the 1920s as part of rural reconstruction efforts.",
+                impact: "Santiniketan represents the fusion of traditional craftsmanship with modern design philosophy, embodying Tagore's vision of holistic education and cultural preservation.",
+            },
+        ];
+        // [the list's background, its bullets]
+        const COLORS = {
+            orange: ['from-orange-100 to-red-100', 'text-orange-500'],
+            green: ['from-green-100 to-blue-100', 'text-green-500'],
+            pink: ['from-pink-100 to-purple-100', 'text-pink-500'],
+            yellow: ['from-yellow-100 to-orange-100', 'text-yellow-500'],
         };
+        const cards = [...document.querySelectorAll('#places-section [data-item]')];
 
-        function openModal(place) {
+        function openModal(card) {
+            const place = siteContent.of(card) ?? places[cards.indexOf(card)];
+            const [background, bullet] = COLORS[place.color] ?? COLORS.orange;
             const modal = document.getElementById('productModal');
             const title = document.getElementById('modalTitle');
             const content = document.getElementById('modalContent');
 
-            title.textContent = placeData[place].title;
-            content.innerHTML = placeData[place].content;
+            title.textContent = place.title;
+            content.replaceChildren(document.getElementById('place-details').content.cloneNode(true));
+            content.querySelector('[data-background]').classList.add(...background.split(' '));
+            const photo = content.querySelector('img');
+            photo.src = siteContent.address(place.photo);
+            photo.alt = place.name;
+            for (const name of ['famous', 'history', 'impact']) content.querySelector(`[data-detail="${name}"]`).textContent = place[name];
+            content.querySelector('ul').append(...place.products.map((product) => {
+                const item = document.createElement('li');
+                item.className = 'flex items-center';
+                const dot = document.createElement('span');
+                dot.className = `${bullet} mr-2`;
+                dot.textContent = '•';
+                item.append(dot, ` ${product.name}`);
+                return item;
+            }));
 
             modal.classList.remove('hidden');
             document.body.style.overflow = 'hidden';

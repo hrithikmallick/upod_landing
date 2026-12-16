@@ -8,9 +8,15 @@ Static HTML, CSS and JavaScript. There is no build step: the files in this folde
 | `About.html` | Heritage places page |
 | `navbar.html`, `newpie.html` | Fragments that the two pages load at run time |
 | `js/config.js` | The storefront address, the only setting |
-| `js/store-links.js` | Points shop links at the storefront |
+| `js/content.js` | Shows the content published in the shop's admin panel, and points shop links at the storefront |
 | `js/contact.js` | Sends the contact form |
 | `demo.html`, `pie.html` | Old drafts that nothing links to |
+
+## Editing the content
+
+Texts, links, pictures and sections are edited in the shop's admin panel, under **Website content**. `js/content.js` loads the published version and fills the page with it.
+
+The HTML still holds the design, plus a copy of the starting content that shows if the shop cannot be reached. `data-section`, `data-list`, `data-item`, `data-text`, `data-photo` and `data-link` mark the parts that are filled in; the top of `js/content.js` explains each. Their names must match the fields in `src/components/admin/pages.js` in the `E-commerce` repository.
 
 ## Storefront address
 
@@ -20,9 +26,9 @@ The shop is a separate Cloudflare Worker. Set its address in `js/config.js`:
 window.UPOD_STORE_URL = 'https://your-storefront-address';
 ```
 
-- **Shop links:** a link with `data-shop="/casual/products/shirts"` goes to that path on the storefront.
+- **Shop links:** a link whose address starts with `/`, such as `/casual`, goes to that path on the storefront. `data-shop` holds the same path for when the content cannot be loaded.
 - **Contact form:** it posts JSON to `/api/contact` on the storefront.
-- **While the value is empty:** shop links go to the contact section, and the form asks visitors to use Instagram. On `localhost` or `127.0.0.1`, the page uses `http://127.0.0.1:8788` instead.
+- **On your own computer** (`localhost` or `127.0.0.1`), the page always uses the shop at `http://127.0.0.1:8788`, never the live one.
 
 ## Run and check locally
 
@@ -43,15 +49,20 @@ This checks that every local file and `#anchor` in the pages exists. It is case-
 
 ## Release
 
-This repository has no Wrangler config on purpose. The site is already live on a Worker whose name and deploy method are not recorded here, and a config with a wrong name could create a second site or overwrite another Worker.
+The site runs on the Cloudflare Worker `yellow-glitter-c827`. Pushing to Git does not publish it. This repository has no Wrangler config on purpose: one with a wrong name could create a second site or overwrite another Worker.
 
-1. Find the Worker. In the Cloudflare dashboard, open **Workers & Pages** and choose the Worker whose **Domains & Routes** lists the live address. Note its exact name.
-2. Find how it is deployed. Under **Settings > Build**, see whether a Git repository is connected. If it is, a push to its production branch releases the site. If not, someone deploys it by hand: see **Deployments** for who and how.
-3. Set the storefront address in `js/config.js`, starting with `https://`.
-4. Make sure the API accepts requests from the live address of this site. The list is `ALLOWED_ORIGINS` in `wrangler.jsonc` in the `upod` repository. Without this, the contact form fails in the browser.
-5. Run `node scripts/check-links.mjs`.
-6. Release with the method from step 2, then open the live site, follow a shop link and send a test message.
+1. Run `node scripts/check-links.mjs`.
+2. Check that `js/config.js` names the live shop.
+3. From the **parent** folder, run:
 
-Once the name and method are confirmed, record them here.
+   ```sh
+   npx wrangler deploy --name yellow-glitter-c827 --assets ./UPODHOUKON_LandingPage --compatibility-date 2026-08-20
+   ```
+
+4. Open the live site, follow a shop link and send a test message.
+
+To undo a release: `npx wrangler rollback --name yellow-glitter-c827`.
+
+The API must accept this site's address for the contact form to work. The list is `ALLOWED_ORIGINS` in `wrangler.jsonc` in the `upod` repository.
 
 `.assetsignore` keeps the README, scripts and Git files off the public site when Wrangler uploads this folder. Other upload methods, such as dragging the folder into the dashboard, may ignore it.

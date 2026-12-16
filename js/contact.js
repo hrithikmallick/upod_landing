@@ -8,9 +8,11 @@ function show(message, ok = false) {
 }
 
 function showInstagram(message) {
+    const account = document.querySelector('a[href*="instagram.com/"]');
+    if (!account) return show(message);
     show(`${message} Please reach us on `);
     const link = document.createElement('a');
-    link.href = document.querySelector('.follow-button a').href;
+    link.href = account.href;
     link.target = '_blank';
     link.rel = 'noopener';
     link.className = 'text-decoration-underline';

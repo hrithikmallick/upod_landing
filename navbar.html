@@ -25,14 +25,14 @@
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg bg-light text-uppercase fixed-top"
+    <nav data-section="menu" data-fixed="landing-menu" class="navbar navbar-expand-lg bg-light text-uppercase fixed-top"
         style="background:#68501f !important; z-index:1030; display:flex; align-items:center;">
         <div class="container-fluid">
             <div class="row justify-content-between align-items-center justify-center w-100">
                 <!-- Brand -->
                 <div class="col-auto flex">
                     <a class="navbar-brand text-white" href="index.html">
-                        <img class="logo" src="images/logo.png" alt="logo">
+                        <img class="logo" src="images/logo.png" alt="logo" data-photo="logo">
                     </a>
                 </div>
 
@@ -50,18 +50,18 @@
                                 aria-label="Close"></button>
                         </div>
                         <div class="offcanvas-body">
-                            <ul class="navbar-nav justify-content-end flex-grow-1 ">
-                                <li class="nav-item">
-                                    <a class="nav-link text-white" href="index.html">Home</a>
+                            <ul class="navbar-nav justify-content-end flex-grow-1 " data-list="links">
+                                <li class="nav-item" data-item>
+                                    <a class="nav-link text-white" data-text="label" data-link="link" href="index.html">Home</a>
                                 </li>
-                                <li class="nav-item">
-                                    <a class="nav-link text-white" href="https://shop.upodhoukon.com/shop">Shop</a>
+                                <li class="nav-item" data-item>
+                                    <a class="nav-link text-white" data-text="label" data-link="link" href="https://shop.upodhoukon.com/shop">Shop</a>
                                 </li>
-                                <li class="nav-item">
-                                    <a class="nav-link text-white" href="index.html#contact-us">Contact</a>
+                                <li class="nav-item" data-item>
+                                    <a class="nav-link text-white" data-text="label" data-link="link" href="index.html#contact-us">Contact</a>
                                 </li>
-                                <li class="nav-item">
-                                    <a class="nav-link text-white" href="index.html#about">About</a>
+                                <li class="nav-item" data-item>
+                                    <a class="nav-link text-white" data-text="label" data-link="link" href="index.html#about">About</a>
                                 </li>
                             </ul>
                         </div>

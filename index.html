@@ -10,6 +10,8 @@
     integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
   <link rel="stylesheet" type="text/css" href="style.css">
+  <script src="js/config.js"></script>
+  <script src="js/content.js"></script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -301,7 +303,7 @@
   </style>
 </head>
 
-<body class="homepage">
+<body class="homepage" data-page="landing-home">
   <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
     <defs>
       <symbol xmlns="http://www.w3.org/2000/svg" id="arrow-right" viewBox="0 0 24 24">
@@ -325,14 +327,14 @@
   </svg>
 
   <div class="preloader text-white fs-6 text-uppercase overflow-hidden"></div>
-  <nav class="navbar navbar-expand-lg bg-light text-uppercase fixed-top"
+  <nav data-section="menu" data-fixed="landing-menu" class="navbar navbar-expand-lg bg-light text-uppercase fixed-top"
     style="background:#68501f !important; z-index:1030; display:flex; align-items:center;">
     <div class="container-fluid">
       <div class="row justify-content-between align-items-center justify-center w-100">
         <!-- Brand -->
         <div class="col-auto flex">
           <a class="navbar-brand text-white" href="index.html">
-            <img class="logo" src="images/logo.png" alt="logo">
+            <img class="logo" src="images/logo.png" alt="logo" data-photo="logo">
           </a>
         </div>
 
@@ -349,18 +351,18 @@
               <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
             </div>
             <div class="offcanvas-body">
-              <ul class="navbar-nav justify-content-end flex-grow-1 ">
-                <li class="nav-item">
-                  <a class="nav-link text-white" href="index.html">Home</a>
+              <ul class="navbar-nav justify-content-end flex-grow-1 " data-list="links">
+                <li class="nav-item" data-item>
+                  <a class="nav-link text-white" data-text="label" data-link="link" href="index.html">Home</a>
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link text-white" href="https://shop.upodhoukon.com/shop" data-shop="/shop">Shop</a>
+                <li class="nav-item" data-item>
+                  <a class="nav-link text-white" data-text="label" data-link="link" href="https://shop.upodhoukon.com/shop" data-shop="/shop">Shop</a>
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link text-white" href="#contact-us">Contact</a>
+                <li class="nav-item" data-item>
+                  <a class="nav-link text-white" data-text="label" data-link="link" href="#contact-us">Contact</a>
                 </li>
-                <li class="nav-item">
-                  <a class="nav-link text-white" href="#about">About</a>
+                <li class="nav-item" data-item>
+                  <a class="nav-link text-white" data-text="label" data-link="link" href="#about">About</a>
                 </li>
               </ul>
             </div>
@@ -370,74 +372,74 @@
     </div>
   </nav>
 
-  <section id="billboard" class="bg-light py-5" data-aos="fade-up">
+  <section id="billboard" data-section="hero" class="bg-light py-5" data-aos="fade-up">
     <section id="hero" class="section hero animate">
       <div class="hero-overlay">
         <div class="hero-content">
-          <h1>Celebrate Bangali Culture</h1>
-          <a href="#contact-us" data-shop="/shop" class="btn">Shop Now</a>
+          <h1 data-text="heading">Celebrate Bangali Culture</h1>
+          <a href="#contact-us" data-shop="/shop" class="btn" data-text="button" data-link="link">Shop Now</a>
         </div>
       </div>
     </section>
   </section>
 
   <!-- follow us on instagram -->
-  <section class="instagram" data-aos="fade-up">
+  <section class="instagram" data-section="instagram" data-aos="fade-up">
     <!-- Follow Button -->
     <div class="follow-button">
       <a href="https://www.instagram.com/upodhoukon.in/?igsh=Z25weHAwYms4dzBy#" target="_blank"
-        class="btn btn-dark px-5">Follow us on Instagram</a>
+        class="btn btn-dark px-5" data-text="button" data-link="link">Follow us on Instagram</a>
     </div>
 
     <!-- Instagram Images -->
     <div class="container-fluid px-0" data-aos="fade-up-left">
-      <div class="row g-2">
+      <div class="row g-2" data-list="photos">
 
         <!-- Repeat this block for each image -->
-        <div class="col-6 col-sm-4 col-md-2">
+        <div class="col-6 col-sm-4 col-md-2" data-item>
           <div class="p-2">
-            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame">
-              <img src="images/ins/WhatsApp Image 2025-07-26 at 13.17.18_dc81a150.jpg" alt="Instagram Image">
+            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame" data-link="link">
+              <img src="images/ins/WhatsApp Image 2025-07-26 at 13.17.18_dc81a150.jpg" alt="Instagram Image" data-photo="photo">
             </a>
           </div>
         </div>
 
-        <div class="col-6 col-sm-4 col-md-2">
+        <div class="col-6 col-sm-4 col-md-2" data-item>
           <div class="p-2">
-            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame">
-              <img src="images/ins/WhatsApp Image 2025-07-26 at 13.17.19_ad07a529.jpg" alt="Instagram Image">
+            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame" data-link="link">
+              <img src="images/ins/WhatsApp Image 2025-07-26 at 13.17.19_ad07a529.jpg" alt="Instagram Image" data-photo="photo">
             </a>
           </div>
         </div>
 
-        <div class="col-6 col-sm-4 col-md-2">
+        <div class="col-6 col-sm-4 col-md-2" data-item>
           <div class="p-2">
-            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame">
-              <img src="images/ins/WhatsApp Image 2025-07-26 at 13.17.20_50212300.jpg" alt="Instagram Image">
+            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame" data-link="link">
+              <img src="images/ins/WhatsApp Image 2025-07-26 at 13.17.20_50212300.jpg" alt="Instagram Image" data-photo="photo">
             </a>
           </div>
         </div>
 
-        <div class="col-6 col-sm-4 col-md-2">
+        <div class="col-6 col-sm-4 col-md-2" data-item>
           <div class="p-2">
-            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame">
-              <img src="images/ins/122.jpg" alt="Instagram Image">
+            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame" data-link="link">
+              <img src="images/ins/122.jpg" alt="Instagram Image" data-photo="photo">
             </a>
           </div>
         </div>
 
-        <div class="col-6 col-sm-4 col-md-2">
+        <div class="col-6 col-sm-4 col-md-2" data-item>
           <div class="p-2">
-            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame">
-              <img src="images/ins/545.jpg" alt="Instagram Image">
+            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame" data-link="link">
+              <img src="images/ins/545.jpg" alt="Instagram Image" data-photo="photo">
             </a>
           </div>
         </div>
 
-        <div class="col-6 col-sm-4 col-md-2">
+        <div class="col-6 col-sm-4 col-md-2" data-item>
           <div class="p-2">
-            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame">
-              <img src="images/ins/hand.jpg" alt="Instagram Image">
+            <a href="https://www.instagram.com/templatesjungle/" target="_blank" class="d-block insta-frame" data-link="link">
+              <img src="images/ins/hand.jpg" alt="Instagram Image" data-photo="photo">
             </a>
           </div>
         </div>
@@ -447,27 +449,27 @@
   </section>
 
   <!-- map -->
-  <section data-aos="fade-right"
+  <section data-section="map" data-aos="fade-right"
     class="min-h-screen flex flex-col md:flex-row items-center justify-between px-8 md:px-20 py-12 gap-12 relative overflow-hidden">
 
     <!-- Left Content -->
     <div class="max-w-xl space-y-6 text-center animate-fadeIn" data-aos="fade-down-right">
       <h1 class="text-4xl md:text-5xl font-extrabold leading-snug">
-        <span class="text-orange-700 block">🌸Proudly Made in West Bengal</span>
-        <span class="text-gray-900 block mt-2">Upodhoukon</span>
+        <span class="text-orange-700 block" data-text="eyebrow">🌸Proudly Made in West Bengal</span>
+        <span class="text-gray-900 block mt-2" data-text="heading">Upodhoukon</span>
       </h1>
 
       <!-- Decorative line -->
       <div class="w-24 h-1 bg-orange-500 rounded-full mx-auto"></div>
 
-      <p class="text-gray-600 text-lg leading-relaxed">
+      <p class="text-gray-600 text-lg leading-relaxed" data-text="text">
         Upodhoukon (উপঢৌকন) is a legacy of love, culture, and craftsmanship — a gift given with deep respect.
         Each piece we create carries Bengal’s heritage and tradition, weaving stories into every thread.
       </p>
 
       <!-- Button Centered -->
       <div class="flex items-center justify-center pt-4">
-        <a href="About.html"
+        <a href="About.html" data-text="button" data-link="link"
           class="bg-[#864a0b] text-white px-6 py-3 rounded-full text-lg font-semibold hover:bg-orange-600 transition-all duration-300 shadow-md hover:shadow-lg mx-auto">
           Explore Collection
         </a>
@@ -480,44 +482,44 @@
       <div
         class="absolute -top-20 -right-20 w-72 h-72 bg-orange-200 rounded-full opacity-20 blur-3xl animate-pulse hidden md:block">
       </div>
-      <img src="images/map2-removebg.png" alt="West Bengal Map" class="w-3/4 h-[90vh] object-contain drop-shadow-2xl" />
+      <img src="images/map2-removebg.png" alt="West Bengal Map" data-photo="photo" data-alt="photoAlt" class="w-3/4 h-[90vh] object-contain drop-shadow-2xl" />
     </div>
 
   </section>
 
   <!-- two different cultures -->
-  <section class="relative bg-gradient-to-r from-yellow-50 to-pink-50 py-16 px-6 md:px-16">
+  <section data-section="cultures" class="relative bg-gradient-to-r from-yellow-50 to-pink-50 py-16 px-6 md:px-16">
     <div class="max-w-6xl mx-auto text-center">
       <!-- Heading -->
-      <h2 class="text-3xl md:text-5xl font-bold text-gray-800 mb-6">
+      <h2 class="text-3xl md:text-5xl font-bold text-gray-800 mb-6" data-text="heading" data-accent="text-orange-900">
         Celebrating <span class="text-orange-900">Two Cultures</span>
       </h2>
-      <p class="text-gray-600 max-w-2xl mx-auto mb-12">
+      <p class="text-gray-600 max-w-2xl mx-auto mb-12" data-text="text" data-accent="font-semibold">
         We bring together the richness of <span class="font-semibold">Traditional</span> values
         with the elegance of <span class="font-semibold">Western</span> lifestyle,
         creating designs that connect both worlds.
       </p>
 
       <!-- Cards -->
-      <div class="grid md:grid-cols-2 gap-10">
+      <div class="grid md:grid-cols-2 gap-10" data-list="cards">
         <!-- Traditional -->
-        <div class="group perspective w-100 mx-auto">
+        <div class="group perspective w-100 mx-auto" data-item>
           <div
             class="relative w-full h-80 rounded-2xl shadow-lg transition-transform duration-700 transform-style-preserve-3d group-hover:rotate-y-180">
 
             <!-- Front side -->
             <div class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden">
-              <img src="images/new/young-indian-woman-wearing-sari_23-2149400840.jpg" alt="Traditional Culture"
+              <img src="images/new/young-indian-woman-wearing-sari_23-2149400840.jpg" alt="Traditional Culture" data-photo="photo" data-alt="photoAlt"
                 class="w-full h-full object-cover">
               <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
-                <h3 class="text-white text-2xl md:text-3xl font-bold opacity-90">Traditional</h3>
+                <h3 class="text-white text-2xl md:text-3xl font-bold opacity-90" data-text="heading">Traditional</h3>
               </div>
             </div>
 
             <!-- Back side -->
             <div
               class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden bg-yellow-700 text-white p-6 rotate-y-180 flex items-center justify-center">
-              <p class="text-sm md:text-base">
+              <p class="text-sm md:text-base" data-text="text">
                 Traditional culture values heritage, rituals, and long-standing customs passed down through
                 generations. It emphasizes community, family ties, and cultural expressions like music, dance,
                 and clothing.
@@ -527,22 +529,22 @@
           </div>
         </div>
         <!-- Western -->
-        <div class="group perspective w-100 mx-auto">
+        <div class="group perspective w-100 mx-auto" data-item>
           <div
             class="relative w-full h-80 rounded-2xl shadow-lg transition-transform duration-700 transform-style-preserve-3d group-hover:rotate-y-180">
 
             <!-- Front side -->
             <div class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden">
-              <img src="images/new/new2.jpg" alt="Traditional Culture" class="w-full h-full object-cover">
+              <img src="images/new/new2.jpg" alt="Traditional Culture" data-photo="photo" data-alt="photoAlt" class="w-full h-full object-cover">
               <div class="absolute inset-0 bg-black/40 flex items-center justify-center">
-                <h3 class="text-white text-2xl md:text-3xl font-bold opacity-90">Western</h3>
+                <h3 class="text-white text-2xl md:text-3xl font-bold opacity-90" data-text="heading">Western</h3>
               </div>
             </div>
 
             <!-- Back side -->
             <div
               class="absolute w-full h-full backface-hidden rounded-2xl overflow-hidden bg-yellow-700 text-white p-6 rotate-y-180 flex items-center justify-center">
-              <p class="text-sm md:text-base">
+              <p class="text-sm md:text-base" data-text="text">
                 Traditional culture values heritage, rituals, and long-standing customs passed down through
                 generations. It emphasizes community, family ties, and cultural expressions like music, dance,
                 and clothing.
@@ -556,16 +558,15 @@
   </section>
 
   <!-- our value -->
-  <section class="process-section py-5" data-aos="fade-up">
+  <section data-section="values" class="process-section py-5" data-aos="fade-up">
     <div class="container text-center">
       <!-- Section Header -->
       <div class="mb-5">
-        <span class="badge bg-light text-dark px-3 py-3">OUR VALUE</span>
+        <span class="badge bg-light text-dark px-3 py-3" data-text="eyebrow">OUR VALUE</span>
         <h2 class="fw-bold mt-3">
-          <span class="text-danger text-xl">The Values</span> <span class="text-dark text-xl">We Weave</span>
+          <span class="text-danger text-xl" data-text="headingAccent">The Values</span> <span class="text-dark text-xl" data-text="heading">We Weave</span>
         </h2>
-        <p class="text-muted">
-          At Upodhoukon, we are not just creating clothes — we are weaving stories, reviving heritage, and passing down
+        <p class="text-muted" data-text="text"> At Upodhoukon, we are not just creating clothes — we are weaving stories, reviving heritage, and passing down
           the spirit of love and giving through every thread.
         </p>
       </div>
@@ -578,28 +579,28 @@
             fill="none" />
         </svg>
 
-        <div class="d-flex justify-content-between align-items-center position-relative">
+        <div class="d-flex justify-content-between align-items-center position-relative" data-list="steps">
           <!-- Step 1 -->
-          <div class="process-car-1">
-            <div class="step-number">01</div>
-            <h4 class="fw-bold">Reviving Heritage</h4>
-            <p class="text-muted">Every weave, every motif, keeps alive Bengal’s textile legacy — needle by needle,
+          <div class="process-car-1" data-item>
+            <div class="step-number" data-text="number">01</div>
+            <h4 class="fw-bold" data-text="heading">Reviving Heritage</h4>
+            <p class="text-muted" data-text="text">Every weave, every motif, keeps alive Bengal’s textile legacy — needle by needle,
               thread by thread.</p>
           </div>
 
           <!-- Step 2 -->
-          <div class="process-car-2">
-            <div class="step-number">02</div>
-            <h4 class="fw-bold">Conscious Fashion</h4>
-            <p class="text-muted">We honor craftsmen, respect the planet, and create fashion that sustains rather than
+          <div class="process-car-2" data-item>
+            <div class="step-number" data-text="number">02</div>
+            <h4 class="fw-bold" data-text="heading">Conscious Fashion</h4>
+            <p class="text-muted" data-text="text">We honor craftsmen, respect the planet, and create fashion that sustains rather than
               consumes.</p>
           </div>
 
           <!-- Step 3 -->
-          <div class="process-car-3">
-            <div class="step-number">03</div>
-            <h4 class="fw-bold">Tradition Meets Trend</h4>
-            <p class="text-muted">Not just a brand — but custodians of heritage and storytellers in cloth, offering
+          <div class="process-car-3" data-item>
+            <div class="step-number" data-text="number">03</div>
+            <h4 class="fw-bold" data-text="heading">Tradition Meets Trend</h4>
+            <p class="text-muted" data-text="text">Not just a brand — but custodians of heritage and storytellers in cloth, offering
               gifts you can wear and share.</p>
           </div>
 
@@ -613,49 +614,49 @@
   </section>
 
   <!-- pie chart -->
-  <section class="pie-section bg-gradient-to-r from-yellow-50 to-pink-50 mb-5" data-aos="fade-up">
+  <section data-section="styles" class="pie-section bg-gradient-to-r from-yellow-50 to-pink-50 mb-5" data-aos="fade-up">
     <div class="container">
       <div id="pie" class="d-flex  justify-content-center align-items-center"></div>
     </div>
   </section>
 
-  <section class="categories overflow-hidden" data-aos="fade-up">
+  <section data-section="categories" class="categories overflow-hidden" data-aos="fade-up">
     <div class="container">
       <div class="open-up" data-aos="zoom-out">
-        <div class="row g-4">
+        <div class="row g-4" data-list="cards">
 
           <!-- Men's Category -->
-          <div class="col-md-4">
+          <div class="col-md-4" data-item>
             <div class="cat-item product-frame">
-              <a href="#contact-us" data-shop="/casual" class="d-block frame-wrapper">
-                <img src="images/new/new4.jpg" alt="categories" class="product-image img-fluid">
+              <a href="#contact-us" data-shop="/casual" class="d-block frame-wrapper" data-link="link">
+                <img src="images/new/new4.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="button">
               </a>
               <div class="category-content text-center mt-3">
-                <a href="#contact-us" data-shop="/casual" class="btn btn-dark text-uppercase px-4">Shop for men</a>
+                <a href="#contact-us" data-shop="/casual" class="btn btn-dark text-uppercase px-4" data-text="button" data-link="link">Shop for men</a>
               </div>
             </div>
           </div>
 
           <!-- Women's Category -->
-          <div class="col-md-4">
+          <div class="col-md-4" data-item>
             <div class="cat-item product-frame">
-              <a href="#contact-us" data-shop="/casual" class="d-block frame-wrapper">
-                <img src="images/img788.jpg" alt="categories" class="product-image img-fluid">
+              <a href="#contact-us" data-shop="/casual" class="d-block frame-wrapper" data-link="link">
+                <img src="images/img788.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="button">
               </a>
               <div class="category-content text-center mt-3">
-                <a href="#contact-us" data-shop="/casual" class="btn btn-dark text-uppercase px-4">Shop for women</a>
+                <a href="#contact-us" data-shop="/casual" class="btn btn-dark text-uppercase px-4" data-text="button" data-link="link">Shop for women</a>
               </div>
             </div>
           </div>
 
           <!-- Accessories Category -->
-          <div class="col-md-4">
+          <div class="col-md-4" data-item>
             <div class="cat-item product-frame">
-              <a href="#contact-us" data-shop="/lifestyle" class="d-block frame-wrapper">
-                <img src="images/ins/hand.jpg" alt="categories" class="product-image img-fluid">
+              <a href="#contact-us" data-shop="/lifestyle" class="d-block frame-wrapper" data-link="link">
+                <img src="images/ins/hand.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="button">
               </a>
               <div class="category-content text-center mt-3">
-                <a href="#contact-us" data-shop="/lifestyle" class="btn btn-dark text-uppercase px-4">Shop Handcraft</a>
+                <a href="#contact-us" data-shop="/lifestyle" class="btn btn-dark text-uppercase px-4" data-text="button" data-link="link">Shop Handcraft</a>
               </div>
             </div>
           </div>
@@ -665,19 +666,19 @@
     </div>
   </section>
 
-  <section id="about" class="collection bg-light position-relative py-5" data-aos="fade-up">
+  <section id="about" data-section="about" class="collection bg-light position-relative py-5" data-aos="fade-up">
     <div class="container">
       <div class="row">
         <div class="collection-item d-flex flex-wrap my-5">
           <div class="col-md-6 column-container">
             <div class="image-holder">
-              <img src="images/ins/about.jpg" alt="collection" class="product-image img-fluid">
+              <img src="images/ins/about.jpg" alt="collection" class="product-image img-fluid" data-photo="photo">
             </div>
           </div>
           <div class="col-md-6 column-container bg-white">
             <div class="collection-content p-5 m-0 m-md-5">
-              <h3 class="element-title text-uppercase">About Us</h3>
-              <p>Upodhoukon (উপঢৌকন) is more than a name—it’s a symbol of love, respect, and culture passed down through
+              <h3 class="element-title text-uppercase" data-text="heading">About Us</h3>
+              <p data-text="text">Upodhoukon (উপঢৌকন) is more than a name—it’s a symbol of love, respect, and culture passed down through
                 generations. In Bengal, Upodhoukon means a gift given with affection and honor. Every creation we
                 make—whether a drape, wrap, or wear close to the heart—carries that spirit of giving.
 
@@ -692,86 +693,86 @@
     </div>
   </section>
 
-  <section id="new-arrival" class="new-arrival product-carousel py-5 position-relative overflow-hidden"
+  <section id="new-arrival" data-section="arrivals" class="new-arrival product-carousel py-5 position-relative overflow-hidden"
     data-aos="fade-up">
     <div class="container">
       <div class="d-flex flex-wrap justify-content-between align-items-center mt-5 mb-3">
-        <h4 class="text-uppercase">Our New Arrivals</h4>
-        <a href="#contact-us" data-shop="/shop" class="btn-link">View All Products</a>
+        <h4 class="text-uppercase" data-text="heading">Our New Arrivals</h4>
+        <a href="#contact-us" data-shop="/shop" class="btn-link" data-text="button" data-link="link">View All Products</a>
       </div>
       <div class="swiper product-swiper open-up" data-aos="zoom-out">
-        <div class="swiper-wrapper d-flex">
-          <div class="swiper-slide">
+        <div class="swiper-wrapper d-flex" data-list="items">
+          <div class="swiper-slide" data-item>
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-                <a href="#contact-us" data-shop="/casual/products/clothing">
-                  <img src="images/img1_files/1.jpg" alt="categories" class="product-image img-fluid">
+                <a href="#contact-us" data-shop="/casual/products/clothing" data-link="link">
+                  <img src="images/img1_files/1.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="name">
                 </a>
                 <div class="product-content">
                   <h5 class="element-title text-uppercase fs-5 mt-3">
-                    <a href="#contact-us" data-shop="/casual/products/clothing">Dark florish onepiece</a>
+                    <a href="#contact-us" data-shop="/casual/products/clothing" data-text="name" data-link="link">Dark florish onepiece</a>
                   </h5>
-                  <a href="#contact-us" data-shop="/casual/products/clothing" class="text-decoration-none" data-after="Shop Now"><span></span></a>
+                  <a href="#contact-us" data-shop="/casual/products/clothing" data-link="link" class="text-decoration-none" data-after="Shop Now"><span></span></a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="swiper-slide">
+          <div class="swiper-slide" data-item>
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-                <a href="#contact-us" data-shop="/casual/products/shirts">
-                  <img src="images/img1_files/2.jpg" alt="categories" class="product-image img-fluid">
+                <a href="#contact-us" data-shop="/casual/products/shirts" data-link="link">
+                  <img src="images/img1_files/2.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="name">
                 </a>
                 <div class="product-content">
                   <h5 class="text-uppercase fs-5 mt-3">
-                    <a href="#contact-us" data-shop="/casual/products/shirts">Baggy Shirt</a>
+                    <a href="#contact-us" data-shop="/casual/products/shirts" data-text="name" data-link="link">Baggy Shirt</a>
                   </h5>
-                  <a href="#contact-us" data-shop="/casual/products/shirts" class="text-decoration-none" data-after="Shop Now"><span></span></a>
+                  <a href="#contact-us" data-shop="/casual/products/shirts" data-link="link" class="text-decoration-none" data-after="Shop Now"><span></span></a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="swiper-slide">
+          <div class="swiper-slide" data-item>
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-                <a href="#contact-us" data-shop="/casual/products/shirts">
-                  <img src="images/img1_files/3.jpg" alt="categories" class="product-image img-fluid">
+                <a href="#contact-us" data-shop="/casual/products/shirts" data-link="link">
+                  <img src="images/img1_files/3.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="name">
                 </a>
                 <div class="product-content">
                   <h5 class="text-uppercase fs-5 mt-3">
-                    <a href="#contact-us" data-shop="/casual/products/shirts">Cotton off-white shirt</a>
+                    <a href="#contact-us" data-shop="/casual/products/shirts" data-text="name" data-link="link">Cotton off-white shirt</a>
                   </h5>
-                  <a href="#contact-us" data-shop="/casual/products/shirts" class="text-decoration-none" data-after="Shop Now"><span></span></a>
+                  <a href="#contact-us" data-shop="/casual/products/shirts" data-link="link" class="text-decoration-none" data-after="Shop Now"><span></span></a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="swiper-slide">
+          <div class="swiper-slide" data-item>
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-                <a href="#contact-us" data-shop="/casual/products/clothing">
-                  <img src="images/img1_files/4.jpg" alt="categories" class="product-image img-fluid">
+                <a href="#contact-us" data-shop="/casual/products/clothing" data-link="link">
+                  <img src="images/img1_files/4.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="name">
                 </a>
                 <div class="product-content">
                   <h5 class="text-uppercase fs-5 mt-3">
-                    <a href="#contact-us" data-shop="/casual/products/clothing">Crop sweater</a>
+                    <a href="#contact-us" data-shop="/casual/products/clothing" data-text="name" data-link="link">Crop sweater</a>
                   </h5>
-                  <a href="#contact-us" data-shop="/casual/products/clothing" class="text-decoration-none" data-after="Shop Now"><span></span></a>
+                  <a href="#contact-us" data-shop="/casual/products/clothing" data-link="link" class="text-decoration-none" data-after="Shop Now"><span></span></a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="swiper-slide">
+          <div class="swiper-slide" data-item>
             <div class="product-item image-zoom-effect link-effect">
               <div class="image-holder position-relative">
-                <a href="#contact-us" data-shop="/casual/products/clothing">
-                  <img src="images/img1_files/5.jpg" alt="categories" class="product-image img-fluid">
+                <a href="#contact-us" data-shop="/casual/products/clothing" data-link="link">
+                  <img src="images/img1_files/5.jpg" alt="categories" class="product-image img-fluid" data-photo="photo" data-alt="name">
                 </a>
                 <div class="product-content">
                   <h5 class="text-uppercase fs-5 mt-3">
-                    <a href="#contact-us" data-shop="/casual/products/clothing">Crop sweater</a>
+                    <a href="#contact-us" data-shop="/casual/products/clothing" data-text="name" data-link="link">Crop sweater</a>
                   </h5>
-                  <a href="#contact-us" data-shop="/casual/products/clothing" class="text-decoration-none" data-after="Shop Now"><span> </span></a>
+                  <a href="#contact-us" data-shop="/casual/products/clothing" data-link="link" class="text-decoration-none" data-after="Shop Now"><span> </span></a>
                 </div>
               </div>
             </div>
@@ -788,21 +789,21 @@
     </div>
   </section>
 
-  <div id="weare" class="section" data-aos="fade-down-right">
+  <div id="weare" data-section="photosText" class="section" data-aos="fade-down-right">
     <!-- Frames -->
-    <div class="frames">
-      <div class="frame">
-        <img src="images/new/WhatsApp Image 2025-09-18 at 22.03.26_c02e7689.jpg" alt="Frame 1" />
+    <div class="frames" data-list="photos">
+      <div class="frame" data-item>
+        <img src="images/new/WhatsApp Image 2025-09-18 at 22.03.26_c02e7689.jpg" alt="Frame 1" data-photo="photo" />
       </div>
-      <div class="frame">
-        <img src="images/new/new3.jpg" alt="Frame 1" />
+      <div class="frame" data-item>
+        <img src="images/new/new3.jpg" alt="Frame 1" data-photo="photo" />
       </div>
     </div>
 
     <!-- Text Section -->
     <div class="text-container" data-aos="fade-up-left">
-      <h2>Who we are</h2>
-      <p class="quote-text">
+      <h2 data-text="heading">Who we are</h2>
+      <p class="quote-text" data-text="text">
         Upodhoukon (উপঢৌকন) is more than just a brand — it is a symbol of love, respect, and heritage. Rooted in Bengali
         culture, every creation carries the spirit of giving, blending timeless tradition with modern style. We are not
         just makers of fabrics, but keepers of stories woven through memories, festivals, and the artistry of Bengal’s
@@ -811,11 +812,11 @@
     </div>
   </div>
 
-  <div id="whatwedo" class="section mt-[150px] " data-aos="fade-down-right">
+  <div id="whatwedo" data-section="textPhotos" class="section mt-[150px] " data-aos="fade-down-right">
     <!-- Text Section -->
     <div class="text-container" data-aos="fade-up-left">
-      <h2>What we do</h2>
-      <p class="quote-text">
+      <h2 data-text="heading">What we do</h2>
+      <p class="quote-text" data-text="text">
         At Upodhoukon, we do more than create fabrics — we create heartbeaters where every color holds a memory. A
         scarf, a saree, or a T-shirt from us is not just fashion; it is a gift of inheritance, carrying the song of
         tradition and the spirit of Bengal. Our work connects rivers, feasts, and fields, weaving ancestral charm into
@@ -825,55 +826,55 @@
     </div>
 
     <!-- Frames -->
-    <div class="frames">
-      <div class="frame">
-        <img src="images/new/new1.jpg" alt="Frame 1" />
+    <div class="frames" data-list="photos">
+      <div class="frame" data-item>
+        <img src="images/new/new1.jpg" alt="Frame 1" data-photo="photo" />
       </div>
-      <div class="frame">
-        <img src="images/new/new2.jpg" alt="Frame 1" />
+      <div class="frame" data-item>
+        <img src="images/new/new2.jpg" alt="Frame 1" data-photo="photo" />
       </div>
     </div>
   </div>
 
-  <section class="testimonials py-5 bg-light mb-5" data-aos="fade-up">
+  <section data-section="testimonials" class="testimonials py-5 bg-light mb-5" data-aos="fade-up">
     <div class="section-header text-center mt-5">
-      <h3 class="section-title">WE LOVE GOOD COMPLIMENT</h3>
+      <h3 class="section-title" data-text="heading">WE LOVE GOOD COMPLIMENT</h3>
     </div>
     <div class="swiper testimonial-swiper overflow-hidden my-5">
-      <div class="swiper-wrapper d-flex">
-        <div class="swiper-slide">
+      <div class="swiper-wrapper d-flex" data-list="quotes">
+        <div class="swiper-slide" data-item>
           <div class="testimonial-item text-center">
             <blockquote>
-              <p>“Upodhoukon (উপঢৌকন) is not just a name — it's a legacy, a symbol of love, and a celebration of Bengali
+              <p data-text="text">“Upodhoukon (উপঢৌকন) is not just a name — it's a legacy, a symbol of love, and a celebration of Bengali
                 culture wrapped in style.”</p>
-              <div class="review-title text-uppercase">piyas</div>
+              <div class="review-title text-uppercase" data-text="name">piyas</div>
             </blockquote>
           </div>
         </div>
-        <div class="swiper-slide">
+        <div class="swiper-slide" data-item>
           <div class="testimonial-item text-center">
             <blockquote>
-              <p>“Best fitted white denim shirt more than expected crazy soft,
+              <p data-text="text">“Best fitted white denim shirt more than expected crazy soft,
                 flexible</p>
-              <div class="review-title text-uppercase">pritam</div>
+              <div class="review-title text-uppercase" data-text="name">pritam</div>
             </blockquote>
           </div>
         </div>
-        <div class="swiper-slide">
+        <div class="swiper-slide" data-item>
           <div class="testimonial-item text-center">
             <blockquote>
-              <p>“In Bengali, “Upodhoukon” means a gift — one that’s offered with love, respect, and a deep sense of
+              <p data-text="text">“In Bengali, “Upodhoukon” means a gift — one that’s offered with love, respect, and a deep sense of
                 connection. That spirit of giving is woven into everything we create.”</p>
-              <div class="review-title text-uppercase">Puja</div>
+              <div class="review-title text-uppercase" data-text="name">Puja</div>
             </blockquote>
           </div>
         </div>
-        <div class="swiper-slide">
+        <div class="swiper-slide" data-item>
           <div class="testimonial-item text-center">
             <blockquote>
-              <p>“It’s not just fabric. It’s memory. It’s the whine of the moth, the pulse of rivers, the glow of
+              <p data-text="text">“It’s not just fabric. It’s memory. It’s the whine of the moth, the pulse of rivers, the glow of
                 festivals, and the enduring artistry of Bengal’s weavers.”</p>
-              <div class="review-title text-uppercase">Hrithik</div>
+              <div class="review-title text-uppercase" data-text="name">Hrithik</div>
             </blockquote>
           </div>
         </div>
@@ -883,7 +884,7 @@
   </section>
 
   <!-- counter -->
-  <section id="contact-us" class="contact-us position-relative" style="background: url('images/pattern-bg.png') no-repeat center center/cover;
+  <section id="contact-us" data-section="contact" class="contact-us position-relative" style="background: url('images/pattern-bg.png') no-repeat center center/cover;
      background-color: #f9f9f9; margin-bottom: 50px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);" data-aos="fade-up">
     <div class="container py-5">
       <div class="row align-items-center">
@@ -891,18 +892,18 @@
         <!-- Left Text Column -->
         <div class="col-lg-6 mb-5 mb-lg-0">
           <div class="p-4">
-            <h2 class="fw-bold text-uppercase mb-3 text-dark">Get In Touch</h2>
-            <p class="text-muted mb-4 fs-5">We'd love to hear from you! Whether you have a question, feedback, or just
+            <h2 class="fw-bold text-uppercase mb-3 text-dark" data-text="heading">Get In Touch</h2>
+            <p class="text-muted mb-4 fs-5" data-text="text">We'd love to hear from you! Whether you have a question, feedback, or just
               want to say hello, feel free to drop us a message below.</p>
             <ul class="list-unstyled text-muted fs-5">
               <li class="mb-3 d-flex align-items-center">
-                <i class="bi bi-telephone-fill me-3 fs-4 text-primary"></i> +91 12345 67890
+                <i class="bi bi-telephone-fill me-3 fs-4 text-primary"></i> <span data-text="phone">+91 12345 67890</span>
               </li>
               <li class="mb-3 d-flex align-items-center">
-                <i class="bi bi-envelope-fill me-3 fs-4 text-primary"></i> support@example.com
+                <i class="bi bi-envelope-fill me-3 fs-4 text-primary"></i> <span data-text="email">support@example.com</span>
               </li>
               <li class="d-flex align-items-center">
-                <i class="bi bi-geo-alt-fill me-3 fs-4 text-primary"></i> 123 Street, City, Country
+                <i class="bi bi-geo-alt-fill me-3 fs-4 text-primary"></i> <span data-text="address">123 Street, City, Country</span>
               </li>
             </ul>
           </div>
@@ -953,7 +954,7 @@
 
 
   <!-- footer -->
-  <footer id="footer" class="mt-5 text-white">
+  <footer id="footer" data-section="footer" data-fixed="landing-menu" class="mt-5 text-white">
     <div class="container">
       <div class="row d-flex flex-wrap justify-content-between py-5">
 
@@ -965,17 +966,16 @@
                 <img src="#" alt="logo" style="max-width: 150px;">
               </a> -->
             </div>
-            <p class="text-muted">
-              The Bengal Store celebrates the essence of Bengal’s heritage
+            <p class="text-muted" data-text="text"> The Bengal Store celebrates the essence of Bengal’s heritage
               with handwoven textiles,
             </p>
-            <ul class="list-unstyled d-flex gap-3 mt-3">
-              <li><a class="text-white fs-5"><i class="bi bi-facebook"></i></a></li>
-              <li><a class="text-white fs-5"><i class="bi bi-twitter"></i></a></li>
-              <li><a class="text-white fs-5"><i class="bi bi-youtube"></i></a></li>
-              <li><a class="text-white fs-5"><i class="bi bi-pinterest"></i></a></li>
-              <li><a href="https://www.instagram.com/upodhoukon.in/?igsh=Z25weHAwYms4dzBy#" target="_blank"
-                  class="text-white fs-5"><i class="bi bi-instagram"></i></a></li>
+            <ul class="list-unstyled d-flex gap-3 mt-3" data-list="social">
+              <li data-item><a class="text-white fs-5" data-link="link"><i class="bi bi-facebook" data-icon="icon"></i></a></li>
+              <li data-item><a class="text-white fs-5" data-link="link"><i class="bi bi-twitter" data-icon="icon"></i></a></li>
+              <li data-item><a class="text-white fs-5" data-link="link"><i class="bi bi-youtube" data-icon="icon"></i></a></li>
+              <li data-item><a class="text-white fs-5" data-link="link"><i class="bi bi-pinterest" data-icon="icon"></i></a></li>
+              <li data-item><a data-link="link" href="https://www.instagram.com/upodhoukon.in/?igsh=Z25weHAwYms4dzBy#" target="_blank"
+                  class="text-white fs-5"><i class="bi bi-instagram" data-icon="icon"></i></a></li>
             </ul>
           </div>
         </div>
@@ -983,13 +983,13 @@
         <!-- Quick Links -->
         <div class="col-md-3 col-sm-6 mb-4">
           <div class="footer-menu">
-            <h5 class="text-uppercase fw-bold mb-4">Quick Links</h5>
-            <ul class="list-unstyled">
-              <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
-              <li class="mb-2"><a href="#about" class="footer-link">About</a></li>
-              <li class="mb-2"><a href="#weare" class="footer-link">Who we are</a></li>
-              <li class="mb-2"><a href="#whatwedo" class="footer-link">What we do</a></li>
-              <li><a href="#contact-us" class="footer-link">Contact</a></li>
+            <h5 class="text-uppercase fw-bold mb-4" data-text="linksHeading">Quick Links</h5>
+            <ul class="list-unstyled" data-list="links">
+              <li class="mb-2" data-item><a href="index.html" class="footer-link" data-text="label" data-link="link">Home</a></li>
+              <li class="mb-2" data-item><a href="#about" class="footer-link" data-text="label" data-link="link">About</a></li>
+              <li class="mb-2" data-item><a href="#weare" class="footer-link" data-text="label" data-link="link">Who we are</a></li>
+              <li class="mb-2" data-item><a href="#whatwedo" class="footer-link" data-text="label" data-link="link">What we do</a></li>
+              <li data-item><a href="#contact-us" class="footer-link" data-text="label" data-link="link">Contact</a></li>
             </ul>
           </div>
         </div>
@@ -997,9 +997,9 @@
         <!-- Help & Info -->
         <div class="col-md-3 col-sm-6 mb-4">
           <div class="footer-menu">
-            <h5 class="text-uppercase fw-bold mb-4">Help & Info</h5>
-            <ul class="list-unstyled">
-              <li class="mb-2"><a href="#contact-us" class="footer-link">Contact Us</a></li>
+            <h5 class="text-uppercase fw-bold mb-4" data-text="helpHeading">Help & Info</h5>
+            <ul class="list-unstyled" data-list="help">
+              <li class="mb-2" data-item><a href="#contact-us" class="footer-link" data-text="label" data-link="link">Contact Us</a></li>
             </ul>
           </div>
         </div>
@@ -1007,12 +1007,12 @@
         <!-- Contact Info -->
         <div class="col-md-3 col-sm-6 mb-4">
           <div class="footer-menu">
-            <h5 class="text-uppercase fw-bold mb-4">Contact Us</h5>
-            <p class="text-muted">Do you have any questions or
+            <h5 class="text-uppercase fw-bold mb-4" data-text="contactHeading">Contact Us</h5>
+            <p class="text-muted" data-text="emailText">Do you have any questions or
               suggestions?</p>
-            <a href="mailto:contact@yourcompany.com" class="footer-link d-block mb-2">contact@yourcompany.com</a>
-            <p class="text-muted mb-1">Do you need support? Call us:</p>
-            <a href="tel:+43720115278" class="footer-link">+43 720 11 52 78</a>
+            <a href="mailto:contact@yourcompany.com" class="footer-link d-block mb-2" data-text="footerEmail" data-mail="footerEmail">contact@yourcompany.com</a>
+            <p class="text-muted mb-1" data-text="phoneText">Do you need support? Call us:</p>
+            <a href="tel:+43720115278" class="footer-link" data-text="footerPhone" data-tel="footerPhone">+43 720 11 52 78</a>
           </div>
         </div>
 
@@ -1022,20 +1022,19 @@
     <!-- Footer Bottom -->
     <div class="border-top border-white py-4">
       <div class="container text-center">
-        <p class="mb-0 small text-white">
+        <p class="mb-0 small text-white" data-text="copyright" data-accent="fw-semibold">
           © 2025 Upodhoukon. All rights reserved. Designed by <span class="fw-semibold">YourCompany</span>.
         </p>
       </div>
     </div>
   </footer>
-  <script src="js/config.js"></script>
-  <script src="js/store-links.js"></script>
   <script>
     // Smooth scrolling for nav links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
+    document.addEventListener('click', function (e) {
+        const anchor = e.target.closest('a[href^="#"]');
+        if (!anchor) return;
         e.preventDefault();
-        const targetId = this.getAttribute('href');
+        const targetId = anchor.getAttribute('href');
         const targetElement = document.getElementById(targetId.slice(1));
 
         if (targetElement) {
@@ -1056,13 +1055,14 @@
             }
           }
         }
-      });
     });
 
+    const pie = document.getElementById("pie");
     const pieLoaded = fetch("newpie.html")
       .then(res => res.text())
       .then(data => {
-        document.getElementById("pie").innerHTML = data;
+        pie.innerHTML = data;
+        siteContent.ready.then(() => siteContent.refill(pie));
         const navbarTogglers = document.querySelectorAll('.navbar-toggler');
         navbarTogglers.forEach(toggler => {
           toggler.addEventListener('click', () => {
@@ -1075,26 +1075,22 @@
 
   <!-- Script -->
   <script>
-    document.addEventListener("DOMContentLoaded", function () {
+    siteContent.ready.then(() => {
       const hero = document.getElementById("hero");
-
-      // Add your images here
-      const images = [
-        "./images/beautiful-young-woman-wearing-sari.jpg",
-        "./images/beautiful-young-woman-wearing-sari.jpg",
-        "./images/beautiful-young-woman-wearing-sari.jpg",
-      ];
+      const photos = (hero && siteContent.of(hero)?.photos || []).map((entry) => siteContent.address(entry.photo)).filter(Boolean);
+      const show = (index) => { hero.style.backgroundImage = `url(${JSON.stringify(photos[index])})`; };
+      if (photos.length) show(0);
 
       let index = 0;
-
-      setInterval(() => {
-        index = (index + 1) % images.length;
-        hero.style.backgroundImage = `url('${images[index]}')`;
+      if (photos.length > 1) setInterval(() => {
+        index = (index + 1) % photos.length;
+        show(index);
       }, 4000);
     });
   </script>
 
   <script src="js/jquery.min.js"></script>
+  <script>jQuery.holdReady(true); // until the sections are in place</script>
   <script src="js/plugins.js"></script>
   <script src="js/SmoothScroll.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
@@ -1104,13 +1100,18 @@
   <script src="js/script.min.js"></script>
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script>
-    if (window.AOS) AOS.init();
+    siteContent.ready.then(() => {
+      if (window.AOS) AOS.init();
+      jQuery.holdReady(false);
+    });
   </script>
   <script>
     window.addEventListener("load", function () {
       window.scrollTo(0, 0);
-      const section = document.getElementById(location.hash.slice(1));
-      if (section) pieLoaded.finally(() => window.scrollTo({ top: section.offsetTop - document.querySelector('.navbar').offsetHeight, behavior: 'instant' }));
+      Promise.allSettled([pieLoaded, siteContent.ready]).then(() => {
+        const section = document.getElementById(location.hash.slice(1));
+        if (section) window.scrollTo({ top: section.offsetTop - document.querySelector('.navbar').offsetHeight, behavior: 'instant' });
+      });
     });
   </script>
 
